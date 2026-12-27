@@ -20,3 +20,41 @@ a { color: var(--accent); }
 nav { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 8px; font-size: .95rem; }
 footer { text-align: center; color: var(--sub); font-size: .85rem; margin-top: 32px; }
 ul { padding-left: 1.3em; margin: 4px 0; }
+
+/* ---- 使い方 Q&A（faq.html） ---- */
+.faq-back { margin: -8px 0 8px; font-size: .95rem; }
+
+.faq-search-label { display: block; font-weight: 700; margin-bottom: 6px; }
+#faq-search { width: 100%; font: inherit; font-size: 1.05rem; padding: 10px 14px; border: 2px solid var(--line); border-radius: 999px; background: #fffdfb; color: var(--ink); }
+#faq-search:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(232,90,122,.2); }
+#faq-status { margin: 6px 0 0; }
+.faq-nav { gap: 8px; margin-top: 10px; }
+.faq-nav a { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border-radius: 999px; background: #fff0ec; text-decoration: none; font-size: .9rem; }
+.faq-count { font-size: .75rem; color: var(--sub); }
+.faq-empty { background: var(--card); border-radius: 20px; padding: 16px 24px; }
+.faq-theme { scroll-margin-top: 16px; }
+.qa { scroll-margin-top: 16px; }
+.qa summary { padding: 4px 0; }
+.qa summary:focus-visible { outline: 3px solid rgba(232,90,122,.4); border-radius: 6px; }
+.qa-body { padding: 6px 0 4px; }
+.qa-a { margin: 4px 0 8px; }
+.steps { list-style: none; counter-reset: step; padding: 0; margin: 8px 0; }
+.steps li { counter-increment: step; position: relative; padding-left: 2.2em; margin: 6px 0; }
+.steps li::before { content: counter(step); position: absolute; left: 0; top: .15em; width: 1.6em; height: 1.6em; line-height: 1.6em; border-radius: 50%; background: #fff0ec; color: var(--accent); text-align: center; font-weight: 700; font-size: .9em; }
+.steps li.has-pin::before { background: var(--accent); color: #fff; }
+.qa-note { color: var(--sub); font-size: .92rem; background: #fff7f4; border-radius: 12px; padding: 8px 12px; margin: 8px 0; }
+.shots { display: flex; flex-wrap: wrap; gap: 16px; margin: 12px 0 4px; }
+.shot { margin: 0; flex: 0 1 240px; min-width: 0; max-width: 260px; }
+.shot-frame { position: relative; border-radius: 18px; overflow: hidden; border: 1px solid var(--line); box-shadow: 0 4px 12px rgba(217,112,127,.15); line-height: 0; }
+.shot-frame img { display: block; width: 100%; height: auto; }
+.pin { position: absolute; transform: translate(-50%, -50%); width: 26px; height: 26px; border-radius: 50%; background: rgba(232,90,122,.92); color: #fff; border: 2px solid #fff; font: 700 14px/22px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif; text-align: center; box-shadow: 0 2px 6px rgba(0,0,0,.3); pointer-events: none; }
+.shot figcaption { font-size: .85rem; color: var(--sub); text-align: center; margin-top: 6px; line-height: 1.4; }
+.qa-link { font-size: .85rem; margin: 8px 0 0; }
+.faq-cta { margin: 4px 0 12px; }
+@media (max-width: 520px) {
+  main { padding: 20px 12px 48px; }
+  section { padding: 16px 16px; }
+  .shots { gap: 10px; }
+  .shot { flex: 1 1 calc(50% - 5px); }
+  .pin { width: 22px; height: 22px; font-size: 12px; line-height: 18px; }
+}
